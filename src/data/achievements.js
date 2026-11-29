@@ -1,0 +1,1 @@
+export const achievements=[{t:'3rd Prize',e:'Smart AI Hackathon 2026, Sense VIT Chennai',p:'AI-powered College ERP'},{t:'2nd Place',e:'Resonance Hackathon',p:'ShelfGuard'},{t:'2nd Place',e:'Royale: From Data to Depth Competition',p:null}]

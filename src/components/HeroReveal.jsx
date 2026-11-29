@@ -47,9 +47,9 @@ export default function HeroReveal({ targetRef }) {
 
   return (
     <div ref={stage} aria-hidden className="absolute inset-x-0 bottom-0 h-[62%] md:inset-0 md:h-full overflow-hidden">
-      <img src="/images/Base_image_desktop.png" alt="" width="1672" height="941" fetchpriority="high" decoding="async" className={IMG} />
+      <img src={`${import.meta.env.BASE_URL}images/Base_image_desktop.png`} alt="" width="1672" height="941" fetchpriority="high" decoding="async" className={IMG} />
       <div ref={reveal} className="reveal-mask absolute inset-0">
-        <img src="/images/Reveal_image_desktop.png" alt="" width="1672" height="941" decoding="async" className={IMG} />
+        <img src={`${import.meta.env.BASE_URL}images/Reveal_image_desktop.png`} alt="" width="1672" height="941" decoding="async" className={IMG} />
       </div>
       <div className="absolute inset-0 pointer-events-none bg-gradient-to-b from-ink via-ink/30 to-transparent md:bg-gradient-to-r md:from-ink md:via-ink/55 md:via-45% md:to-transparent" />
     </div>

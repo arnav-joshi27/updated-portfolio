@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 
 const COUNT = 238
-const frameSrc = i => `/images/edge-ai-sequence/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`
+const frameSrc = i => `${import.meta.env.BASE_URL}images/edge-ai-sequence/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`
 
 // The one scroll-driven showcase. Tall section + sticky stage: normal scrolling drives the frame index,
 // no wheel locking. Frames are drawn on a canvas with contain-fit; a radial mask feathers the teal

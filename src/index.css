@@ -10,3 +10,4 @@ body{background:#0C0C0C;color:#EDEDED;font-family:Kanit,sans-serif;overflow-x:hi
 -webkit-mask-image:radial-gradient(circle var(--reveal-radius) at var(--reveal-x) var(--reveal-y),#000 0%,#000 60%,transparent 100%);
 mask-image:radial-gradient(circle var(--reveal-radius) at var(--reveal-x) var(--reveal-y),#000 0%,#000 60%,transparent 100%)}
 #home{touch-action:pan-y}
+

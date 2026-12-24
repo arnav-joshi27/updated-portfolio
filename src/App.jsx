@@ -1,5 +1,5 @@
 import { MotionConfig } from 'framer-motion'
-import Navbar from './components/Navbar'
+import Navbar from './components/Navbar' 
 import Hero from './components/Hero'
 import Marquee from './components/Marquee'
 import About from './components/About'

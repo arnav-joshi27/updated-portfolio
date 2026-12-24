@@ -10,7 +10,7 @@ Live URL: https://arnav-joshi27.github.io/updated-portfolio/
 - Git
 - A GitHub repository named `updated-portfolio`
 
-## Run locally
+## Run locally 
 
 ```bash
 npm ci
